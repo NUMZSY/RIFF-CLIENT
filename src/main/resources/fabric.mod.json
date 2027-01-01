@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "riff",
+  "version": "1.0.0",
+  "name": "Riff",
+  "icon": "assets/client/textures/riff.png",
+  "description": "Riff utility mod for Minecraft 1.21.11 (single-player).",
+  "authors": [
+    "RIFF"
+  ],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.riff.client.Riff"
+    ]
+  },
+  "mixins": [
+    "mixin.json"
+  ],
+  "accessWidener": "client.accesswidener",
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "fabric-api": "*",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  },
+  "jars": [
+    {
+      "file": "META-INF/jars/kotlin-stdlib-1.9.20.jar"
+    },
+    {
+      "file": "META-INF/jars/kotlinx-serialization-core-jvm-1.6.3.jar"
+    },
+    {
+      "file": "META-INF/jars/media-player-info-0.1.0.jar"
+    }
+  ]
+}
